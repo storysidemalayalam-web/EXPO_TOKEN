@@ -1,0 +1,15 @@
+```bash
+cd /app
+
+# Initialize git (if not already done)
+git init
+git add .
+git commit -m "Initial commit with GitHub Actions"
+
+# Add your GitHub repo
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
+```
